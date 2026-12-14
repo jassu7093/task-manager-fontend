@@ -1,0 +1,36 @@
+:root {
+  --bg: #f4f7f6;
+  --surface: #ffffff;
+  --surface-muted: #edf3f1;
+  --text: #17332f;
+  --muted: #6a7c78;
+  --border: #d8e4e0;
+  --accent: #0f766e;
+  --accent-dark: #0b5c56;
+  --danger: #b84b4b;
+  --shadow: 0 12px 30px rgba(23, 51, 47, 0.08);
+  --sans: "Avenir Next", "Trebuchet MS", sans-serif;
+  font-family: var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+body { min-width: 320px; min-height: 100vh; margin: 0; overflow-x: hidden; }
+
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+a { color: var(--accent); }
+#root { min-height: 100vh; }
+h1, h2, p { margin-top: 0; }
+h1 { margin-bottom: 0.75rem; color: var(--text); font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.05; letter-spacing: -0.04em; }
+label { color: var(--text); font-size: 0.85rem; font-weight: 700; }
+
+input, select, textarea { width: 100%; border: 1px solid var(--border); border-radius: 8px; color: var(--text); background: var(--surface); outline: none; transition: border-color 160ms ease, box-shadow 160ms ease; }
+input, select { min-height: 44px; padding: 0 0.8rem; }
+textarea { min-height: 88px; padding: 0.75rem 0.8rem; resize: vertical; }
+input:focus, select:focus, textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.13); }
